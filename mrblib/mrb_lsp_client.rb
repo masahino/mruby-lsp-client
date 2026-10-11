@@ -41,7 +41,7 @@ module LSP
         raise EOFError, "End of file reached before reading #{length} bytes" if chunk.nil?
 
         bytes_read += chunk.bytesize
-        data += chunk
+        data << chunk
       end
       data
     end
